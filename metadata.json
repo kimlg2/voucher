@@ -1,0 +1,5 @@
+{
+  "name": "Voucher & Points Management App",
+  "description": "An application for beauty salons, gyms, and other service-based businesses to manage customer vouchers and loyalty points, with automated KakaoTalk notifications.",
+  "requestFramePermissions": []
+}
